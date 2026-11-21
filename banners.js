@@ -4,18 +4,18 @@ const carrosselAtivo = true;
 // A ordem da lista define a ordem dos banners.
 // Use exibir: false para ocultar um banner.
 const banners = [
-  {
-    exibir: true,
-    imagem: 'assets/banners/promo.png',
-    imagemDesktop: 'assets/banners/promoweb.png',
-    alt: 'Hoje é dia de chopp duplo. Mais sabor, mais momentos.',
-    // Deixe os textos vazios para exibir somente a imagem.
-    chamada: '',
-    titulo: '',
-    destaque: '',
-    descricao: '',
-    exibirContagem: false,
-  },
+  // {
+  //   exibir: true,
+  //   imagem: 'assets/banners/promo.png',
+  //   imagemDesktop: 'assets/banners/promoweb.png',
+  //   alt: 'Hoje é dia de chopp duplo. Mais sabor, mais momentos.',
+  //   // Deixe os textos vazios para exibir somente a imagem.
+  //   chamada: '',
+  //   titulo: '',
+  //   destaque: '',
+  //   descricao: '',
+  //   exibirContagem: false,
+  // },
   {
     exibir: true,
     imagem: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRgEjBEJANA2Y8s8YfGbxJFy9jjoYvZtd2Ggctog2sNgidNPDX4BrHQN4&s=10',
